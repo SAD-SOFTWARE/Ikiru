@@ -1,0 +1,34 @@
+# Source code (kept local / in a separate private repo, not in this public repo)
+src/
+test/
+public/
+scripts/
+store-assets/
+manifest.config.ts
+vite.config.ts
+tsconfig.json
+package.json
+package-lock.json
+IKIRU_BUILD_SPEC.md
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Packaged extension zips
+ikiru-*.zip
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local scratch
+file.png
